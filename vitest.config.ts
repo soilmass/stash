@@ -30,7 +30,8 @@ export default defineConfig({
         '**/*.d.ts',
         '**/generated/**',
         'lib/db.ts', // live Drizzle/pg client — exercised by integration tests, not units
-        'lib/session.ts', // auth seam — exercised by Playwright once auth is wired
+        'lib/auth.ts', // Better Auth wiring (DB-backed) — integration/e2e, not units
+        'lib/session.ts', // auth seam (getSession) — exercised by Playwright, not units
         'lib/items-repo.ts', // interface only, no executable lines
       ],
       thresholds: {

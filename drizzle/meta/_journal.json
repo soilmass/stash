@@ -8,6 +8,13 @@
       "when": 1780884969398,
       "tag": "0000_faithful_baron_strucker",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1780887162162,
+      "tag": "0001_nappy_gamma_corps",
+      "breakpoints": true
     }
   ]
 }
